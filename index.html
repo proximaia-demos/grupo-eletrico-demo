@@ -39,7 +39,7 @@
   --muted:#93a58d;
 }
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;overflow-x:clip}
 body{
   font-family:"Segoe UI",system-ui,-apple-system,sans-serif;
   background:var(--bg);color:var(--txt);
@@ -81,7 +81,7 @@ header{
 /* hero */
 .hero{
   min-height:100svh;display:grid;grid-template-columns:1.05fr .95fr;
-  align-items:center;gap:4vw;padding:130px 6vw 70px;position:relative;
+  align-items:center;gap:4vw;padding:130px 6vw 70px;position:relative;overflow-x:clip;
 }
 .hero::before{
   content:"";position:absolute;inset:0;pointer-events:none;
